@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf7f4ac7c1884db43a91270b8c2799cb, type: 3}
+  m_Name: GraveBossAttack_2
+  m_EditorClassIdentifier: 
+  attackName: Boss Jump To Spread Fireball
+  attackRange: 200
+  cooldown: 3
+  baseDamage: 1
+  attacks:
+  - {fileID: 11400000, guid: af33d00868145c9489ff5a3010847a5b, type: 2}
+  - {fileID: 11400000, guid: 9a91f99422fff9b4eb6ab04016c528f8, type: 2}

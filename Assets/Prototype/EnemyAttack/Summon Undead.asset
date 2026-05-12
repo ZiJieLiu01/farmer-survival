@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bd6af8c0910fc443a4081ba35e534b8, type: 3}
+  m_Name: Summon Undead
+  m_EditorClassIdentifier: 
+  attackName: Summon Undead
+  attackRange: 200
+  cooldown: 15
+  baseDamage: 1
+  minionPrefabs:
+  - {fileID: 7606289857005680004, guid: 7fc1a65187ea0cf49a94c6679014a5d8, type: 3}
+  - {fileID: 7606289857005680004, guid: 9a0004965e3a4204ab3246b2e107a666, type: 3}
+  - {fileID: 7606289857005680004, guid: dd856144f602be64d9c285d7ae3eb503, type: 3}
+  - {fileID: 7606289857005680004, guid: d3a83209773aa294cafc4f50d46a49b7, type: 3}
+  m_spawnCount: 3
+  m_radiusOut: 10

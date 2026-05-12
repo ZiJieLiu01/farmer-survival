@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7212618349524864ab866876a9dd8d96, type: 3}
+  m_Name: Config_Shovel
+  m_EditorClassIdentifier: 
+  itemName: Shovel
+  itemIcon: {fileID: 143021600, guid: 0d5e657ee5a074e4baa53d5b248a01d2, type: 3}
+  itemPrefab: {fileID: 326304762675849673, guid: 7a322ba1048137546bd77d849f66fc10, type: 3}
+  pickupPrefab: {fileID: 7741685006163183451, guid: dd53e28e6d5cb5845aedbbc8453ab20e, type: 3}
+  itemUI: {fileID: -181907988, guid: d71a3dc7aa20fad4f9a99fc76a9254ba, type: 3}
+  baseDamage: 5
+  attackSpeed: 0.5
+  attackRange: 2
+  knockbackForce: 10

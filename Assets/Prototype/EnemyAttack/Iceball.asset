@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9177efa3a57afd54cabbaa365f82557d, type: 3}
+  m_Name: Iceball
+  m_EditorClassIdentifier: 
+  attackName: Iceball
+  attackRange: 10
+  cooldown: 1
+  baseDamage: 1
+  projectilePrefab: {fileID: 8594676710981520908, guid: 1a393b24dbb14f6428d5e8b4b01b4ad0, type: 3}
+  projectileSpeed: 10
+  projectileCount: 1
+  ownerTag: Enemy

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 051d8658513d6e8428c187ee120fd8d1, type: 3}
+  m_Name: Config_IceStaff
+  m_EditorClassIdentifier: 
+  itemName: Ice Staff
+  itemIcon: {fileID: 0}
+  itemPrefab: {fileID: 2271963655297901776, guid: 282024b9992b8644eb6df03a35359254, type: 3}
+  pickupPrefab: {fileID: 7741685006163183451, guid: f02732059c9a71d4e8082e251d1becb7, type: 3}
+  itemUI: {fileID: 0}
+  baseDamage: 1
+  projectile: {fileID: 8594676710981520908, guid: 1a393b24dbb14f6428d5e8b4b01b4ad0, type: 3}
+  projectileCount: 1
+  projectileSpeed: 20
+  spread: 0
+  spreadAmount: 0
+  fireRate: 1

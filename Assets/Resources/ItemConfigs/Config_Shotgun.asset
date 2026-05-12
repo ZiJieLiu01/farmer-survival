@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 051d8658513d6e8428c187ee120fd8d1, type: 3}
+  m_Name: Config_Shotgun
+  m_EditorClassIdentifier: 
+  itemName: Shotgun
+  itemIcon: {fileID: 1772703093, guid: 0d5e657ee5a074e4baa53d5b248a01d2, type: 3}
+  itemPrefab: {fileID: 1166970838969677247, guid: 9c47aef8ab571f84587872aefc6a0c3b, type: 3}
+  pickupPrefab: {fileID: 7741685006163183451, guid: 0658b78f1dc13b640863425f704dc10f, type: 3}
+  itemUI: {fileID: -762074860, guid: d71a3dc7aa20fad4f9a99fc76a9254ba, type: 3}
+  baseDamage: 2
+  projectile: {fileID: 2320441135022960223, guid: ae8d958f63abb504eb6a920b6e752461, type: 3}
+  projectileCount: 3
+  projectileSpeed: 20
+  spread: 1
+  spreadAmount: 25
+  fireRate: 1

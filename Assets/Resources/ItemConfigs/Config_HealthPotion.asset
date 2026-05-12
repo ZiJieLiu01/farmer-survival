@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cf20fb53f5d4fb41b051f6553cea441, type: 3}
+  m_Name: Config_HealthPotion
+  m_EditorClassIdentifier: 
+  itemName: Health Potion
+  itemIcon: {fileID: 934571490, guid: 0d5e657ee5a074e4baa53d5b248a01d2, type: 3}
+  itemPrefab: {fileID: 4968487350181017632, guid: 9d93c00563fce9e48ab3da8f19f890f4, type: 3}
+  pickupPrefab: {fileID: 7741685006163183451, guid: 6d2eb456976ad984885d73f5108b4cf7, type: 3}
+  itemUI: {fileID: 927338625, guid: d71a3dc7aa20fad4f9a99fc76a9254ba, type: 3}
+  potionEffect: {fileID: 0}

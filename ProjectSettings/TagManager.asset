@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - AttackRange
+  - Enemy
+  - Wall
+  - Projectile
+  - InventoryPanel
+  - UI
+  - Item
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Player
+  - Enemy
+  - Wall
+  - Ground
+  - Undamageable
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Floor
+    uniqueID: 1784688071
+    locked: 0
+  - name: Character Ground UI
+    uniqueID: 1829711313
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Projectile
+    uniqueID: 2785859755
+    locked: 0
+  - name: Health Bar
+    uniqueID: 748977561
+    locked: 0
+  - name: Damage
+    uniqueID: 1953403541
+    locked: 0
